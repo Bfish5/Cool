@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Barber | Glenelg, MD | Walk-Ins Welcome</title>
+  <meta name="description" content="Master Barber in Glenelg, MD. Classic cuts, clean fades, beard work. Walk-ins welcome, Mon–Sat 9:30am–7pm. Call (410) 489-4003.">
+  <meta name="theme-color" content="#0d0d0d">
+  <style>
+    /* Edit colors here */
+    :root{
+      --bg:#0b0b0b; --text:#f7f7f7; --muted:#c7c7c7;
+      --card:#121212; --accent:#d4af37; /* gold accent */
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      line-height:1.6;
+    }
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    /* Header / Nav */
+    header{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:36px;height:36px;border:2px solid var(--accent);border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--accent)}
+    .brand h1{font-size:18px;margin:0;letter-spacing:.5px}
+    .nav ul{display:flex;list-style:none;gap:18px;margin:0;padding:0}
+    .nav a{color:var(--text);padding:6px 8px;border-radius:6px;border:1px solid transparent}
+    .nav a:hover{border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+    /* Hero */
+    .hero{position:relative;min-height:72vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+    .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(20%) contrast(1.1) brightness(.65)}
+    .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at center,rgba(0,0,0,0) 0%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.8) 100%)}
+    .hero .content{position:relative;z-index:1;padding:48px 16px;animation:fadeUp 800ms ease both}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .hero h2{font-size:clamp(28px,5vw,48px);margin:10px 0;font-weight:800;letter-spacing:.5px}
+    .walkins{display:inline-block;color:var(--accent);font-weight:800;font-size:clamp(18px,3.4vw,26px);letter-spacing:1px;margin:4px 0 8px}
+    .tagline{font-size:clamp(14px,2.5vw,18px);color:var(--muted);margin:0 0 18px}
+    .badge{display:inline-block;padding:8px 14px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-weight:600;letter-spacing:.4px;background:rgba(212,175,55,.08)}
+    .ctas{display:flex;justify-content:center;gap:12px;margin-top:16px;flex-wrap:wrap}
+    .button{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--accent);color:#111;font-weight:700;letter-spacing:.3px;box-shadow:0 1px 0 rgba(255,255,255,.2) inset,0 8px 24px rgba(212,175,55,.3);transition:transform .15s,box-shadow .15s,background .2s}
+    .button:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(212,175,55,.35)}
+    .button.hollow{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.2);box-shadow:none}
+    .button.hollow:hover{border-color:var(--accent);color:var(--accent)}
+    /* Sections */
+    .section{padding:64px 0;border-top:1px solid rgba(255,255,255,.06);background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0))}
+    .section h3{font-size:24px;margin:0 0 10px}
+    .lead{color:var(--muted);margin:0 0 24px}
+    .grid{display:grid;gap:24px;grid-template-columns:1.2fr 1fr;align-items:center}
+    .cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:18px;transition:transform .12s,border-color .2s}
+    .card:hover{transform:translateY(-3px);border-color:rgba(212,175,55,.5)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:12px;filter:grayscale(10%)}
+    .review{display:flex;gap:12px}
+    .star{color:#ffcc00}
+    .small{font-size:14px;color:var(--muted)}
+    .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .kicker{text-transform:uppercase;letter-spacing:1px;font-size:12px;color:var(--muted)}
+    .badgelite{display:inline-block;border-radius:6px;padding:4px 8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+    .footer{padding:28px 0;font-size:14px;color:var(--muted);text-align:center;border-top:1px solid rgba(255,255,255,.06)}
+    hr.hr{border:0;height:1px;background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.12) 40%,rgba(255,255,255,0) 100%);margin:26px 0}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.hero{min-height:68vh}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">MB</div>
+        <h1>Master Barber</h1>
+      </div>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top" aria-label="Master Barber Glenelg MD">
+      <!-- Replace with your own hero photo if desired -->
+      <img class="bg" src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=1600&auto=format&fit=crop" alt="Barber giving a haircut in a classic barbershop" loading="eager" width="1600" height="1067">
+      <div class="content container">
+        <span class="badge">Mon–Sat 9:30am–7pm • Sun Closed</span>
+        <h2>Sharp Cuts. Clean Fades. Glenelg's Trusted Barber Shop.</h2>
+        <div class="walkins">WALK-INS WELCOME</div>
+        <p class="tagline">Classic barbershop service with modern style — right here in Glenelg, MD.</p>
+        <div class="ctas">
+          <a class="button" href="tel:+14104894003">Call Now (410) 489-4003</a>
+          <a class="button hollow" href="#contact">Find Us</a>
+        </div>
+        <div style="margin-top:14px" class="small">Booking: Walk-in only • No online booking</div>
+      </div>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="section" id="mission">
+      <div class="container">
+        <div class="grid">
+          <div>
+            <h3>Our Mission</h3>
+            <p class="lead">We keep it simple: quality cuts, a welcoming space, and service you can count on. From precise fades to beard trims, our goal is to have you looking sharp and feeling confident — every single visit.</p>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <!-- Replace image if needed -->
+              <img src="https://images.unsplash.com/photo-1570132257809-35a34b8c39b6?q=80&w=800&auto=format&fit=crop" alt="Barber shaping a fade" loading="lazy" width="800" height="533">
+              <div class="kicker">Attention to detail</div>
+              <strong>Clean lines, even blends</strong>
+              <p class="small">We take the extra minute to get it right.</p>
+            </div>
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=800&auto=format&fit=crop" alt="Community atmosphere inside the barbershop" loading="lazy" width="800" height="533">
+              <div class="kicker">Community first</div>
+              <strong>Local shop feel</strong>
+              <p class="small">Neighbors serving neighbors since day one.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="section" id="about">
+      <div class="container">
+        <h3>About Us</h3>
+        <div class="grid">
+          <div>
+            <p class="lead">Master Barber has been part of the Glenelg community for years, earning a reputation for consistent, no-nonsense service. Our barbers bring a mix of classic technique and modern style — the kind of shop where conversation’s easy and the cut speaks for itself.</p>
+            <p class="lead">Whether you’re coming in for a quick cleanup or a full restyle, we treat every cut with care. That’s why families, professionals, and students alike trust us to keep them looking their best.</p>
+            <div class="badgelite">Walk-ins only • No online booking</div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1517963628607-235ccdd5476e?q=80&w=800&auto=format&fit=crop" alt="Beard trim with straight razor" loading="lazy" width="800" height="533">
+              <strong>Beard work</strong>
+              <p class="small">Shape-ups and trims with a steady hand.</p>
+            </div>
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" alt="Fresh taper haircut" loading="lazy" width="800" height="533">
+              <strong>All styles welcome</strong>
+              <p class="small">From classic to contemporary — we’ve got you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <h3>Customer Reviews</h3>
+        <p class="small">Real words from regulars — sample reviews shown.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="review">
+              <div>
+                <div aria-hidden="true"><span class="star">★★★★★</span></div>
+                <strong>Consistent every time</strong>
+                <p class="small">I’ve been coming here for over a year. Quick in and out, clean fade, and the edge-up is always on point. Prices are fair and the vibe is friendly. — Mark D.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="review">
+              <div>
+                <div aria-hidden="true"><span class="star">★★★★★</span></div>
+                <strong>Great with kids</strong>
+                <p class="small">Took my 7-year-old for a back-to-school cut and they were patient and meticulous. He loved it and so did we. We’ll be back. — Sandra P.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="review">
+              <div>
+                <div aria-hidden="true"><span class="star">★★★★☆</span></div>
+                <strong>Walked in, got seated fast</strong>
+                <p class="small">Stopped by after work and was in a chair within 10 minutes. Solid cut, clean shop, good conversation. Can’t ask for more. — Kevin R.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h3>Contact & Hours</h3>
+        <div class="info">
+          <div>
+            <div class="kicker">Address</div>
+            <p><a href="https://maps.google.com/?q=3881+Ten+Oaks+Rd+%23+C,+Glenelg,+MD+21737" target="_blank" rel="noopener">3881 Ten Oaks Rd # C, Glenelg, MD 21737</a></p>
+
+            <div class="kicker">Phone</div>
+            <p><a href="tel:+14104894003">(410) 489-4003</a></p>
+
+            <div class="kicker">Email</div>
+            <p>None</p>
+          </div>
+
+          <div>
+            <div class="kicker">Hours</div>
+            <p>Mon–Sat: 9:30 AM – 7:00 PM<br>Sun: Closed</p>
+
+            <div class="kicker">Booking</div>
+            <p>Walk-in only. No online booking.</p>
+          </div>
+
+          <div>
+            <a class="button" href="tel:+14104894003">Call Now</a>
+            <a class="button hollow" style="margin-left:8px" href="https://maps.google.com/?q=3881+Ten+Oaks+Rd+%23+C,+Glenelg,+MD+21737" target="_blank" rel="noopener">Get Directions</a>
+            <hr class="hr">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop" alt="Barber chair and workspace" loading="lazy" width="800" height="533" style="width:100%;height:180px;object-fit:cover;border-radius:10px">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year">2025</span> Master Barber — Glenelg, MD • All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Tiny script to keep the year current -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Local Business SEO (optional but lightweight) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Barbershop",
+    "name": "Master Barber",
+    "telephone": "+1-410-489-4003",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3881 Ten Oaks Rd # C",
+      "addressLocality": "Glenelg",
+      "addressRegion": "MD",
+      "postalCode": "21737",
+      "addressCountry": "US"
+    },
+    "image": [
+      "https://images.unsplash.com/photo-1517832606299-7ae9b720a186",
+      "https://images.unsplash.com/photo-1516979187457-637abb4f9353"
+    ],
+    "url": "https://example.com",
+    "openingHours": ["Mo-Sa 09:30-19:00"],
+    "priceRange": "$$",
+    "areaServed": "Glenelg MD"
+  }
+  </script>
+</body>
+</html>
